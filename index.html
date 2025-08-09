@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>3k5g Anti-Dox Campaign</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <div class="spinner" aria-hidden="true"></div>
+      <div class="loader-text">INITIALIZING SECURITY PROTOCOLS...</div>
+    </div>
+  </div>
+
+  <!-- Background video -->
+  <div class="bg-wrap" aria-hidden="true">
+    <video id="bg-video" class="bg-video" autoplay muted loop playsinline poster="poster.jpg">
+      <source src="bg.mp4" type="video/mp4">
+    </video>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <!-- Circular invert overlay -->
+  <div class="invert-circle" id="invertCircle" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <div class="logo">35</div>
+      <div class="title-small">ANTI-DOX</div>
+    </div>
+    <nav>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#guide">Guide</a>
+      <a class="nav-link" href="#resources">Resources</a>
+    </nav>
+    <a class="contact-btn" href="https://facebook.com/ieathumans96" target="_blank" rel="noopener noreferrer">Contact the Creator</a>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <section class="hero">
+      <h1 class="glitch" data-text="HOW TO AVOID GETTING DOXXED">HOW TO AVOID GETTING DOXXED</h1>
+      <p class="lead typewriter">Website made by DS Macabuhay</p>
+    </section>
+
+    <section id="guide" class="terminal">
+      <!-- Each .step contains .prompt and .details (hidden) -->
+      <div class="step">
+        <div class="prompt">➜ Step 1 — Use a trusted VPN or Tor</div>
+        <div class="details">A VPN hides your IP address and encrypts traffic between you and the VPN provider. Choose a no-logs, reputable provider and avoid free VPNs with shady policies. Tor routes traffic through volunteer nodes for strong anonymity but can be slower; consider using Tor Browser for sensitive browsing. Combining VPN + Tor (VPN first) can give layered protection.</div>
+      </div>
+
+      <div class="step">
+        <div class="prompt">➜ Step 2 — Don’t use real name or photos publicly</div>
+        <div class="details">Your real name and face are direct identifiers attackers can use to link accounts. Avoid posting personal photos or images with location cues (room windows, street signs). Use avatars, AI/illustration portraits, or intentionally neutral photos when needed. If you must post a photo, strip metadata and avoid showing distinctive items.</div>
+      </div>
+
+      <div class="step">
+        <div class="prompt">➜ Step 3 — Separate personal & public accounts</div>
+        <div class="details">Keep strictly separate emails, usernames, and phone numbers for private vs public use. Do not reuse usernames across platforms if you want unlinkability. Use strong, unique passwords and a password manager for private accounts. If a public account is compromised, separation prevents easy pivots to your identity.</div>
+      </div>
+
+      <div class="step">
+        <div class="prompt">➜ Step 4 — Strip EXIF metadata from images</div>
+        <div class="details">Photos can store GPS coordinates, device model, and timestamps in EXIF metadata. Attackers extract EXIF to determine where and when an image was taken. Use tools (ExifTool, built-in OS image options, or online metadata removers) to remove EXIF before uploading. Always verify image previews after edits so metadata was removed correctly.</div>
+      </div>
+
+      <div class="step">
+        <div class="prompt">➜ Step 5 — Use disposable emails & phone numbers</div>
+        <div class="details">For throwaway signups, use temporary email services or burner VoIP numbers to avoid linking to your real contact info. ProtonMail / SimpleLogin / AnonAddy provide privacy-friendly options for aliases. Reserve a small set of longer-lived pseudonymous accounts for services you trust. If a disposable leaks, you can discard it without exposing you.</div>
+      </div>
+
+      <div class="step">
+        <div class="prompt">➜ Step 6 — Regularly audit your online footprint</div>
+        <div class="details">Search your name, usernames, and emails using search engines and data-breach sites to see what's public. Remove old profiles, outdated posts, and personal details you no longer want online. Enable alerts on breach trackers and secure exposed accounts immediately. The less available data, the weaker doxx attempts become.</div>
+      </div>
+    </section>
+
+    <section id="resources" class="card">
+      <h2>Resources</h2>
+      <ul>
+        <li>EXIF removal: ExifTool / Photos (iOS/Android) settings</li>
+        <li>VPN recommendations: NordVPN</li>
+        <li>Disposable email: ProtonMail aliases, SimpleLogin</li>
+        <li>Data breach checks: haveibeenpwned.com</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Made by DS Macabuhay and 3k5g.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
